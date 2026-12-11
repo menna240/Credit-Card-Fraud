@@ -1,0 +1,4 @@
+model,pr_auc,roc_auc,precision_at_0.5,recall_at_0.5,chosen_threshold,precision_at_threshold,recall_at_threshold,f1_at_threshold,false_positives,missed_fraud,brier
+Logistic Regression,0.7203,0.9722,0.0562,0.898,0.99,0.5385,0.8571,0.6614,72,14,0.02297
+Random Forest,0.8423,0.9507,0.8706,0.7551,0.35,0.8367,0.8367,0.8367,16,16,0.00051
+Gradient Boosting,0.7383,0.9606,0.4649,0.8776,0.92,0.7767,0.8163,0.796,23,18,0.00187

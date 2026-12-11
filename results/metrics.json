@@ -1,0 +1,205 @@
+{
+  "dataset": {
+    "name": "Credit Card Fraud Detection (ULB Machine Learning Group)",
+    "source": "https://www.openml.org/d/1597",
+    "rows": 284807,
+    "fraud_rows": 492,
+    "fraud_rate": 0.001727485630620034
+  },
+  "split": {
+    "train": 170883,
+    "validation": 56962,
+    "test": 56962,
+    "fraud_in_test": 98,
+    "random_state": 42
+  },
+  "best_model": "Random Forest",
+  "models": {
+    "Logistic Regression": {
+      "val_pr_auc": 0.6751736421919706,
+      "chosen_threshold": 0.99,
+      "val_f1_at_chosen_threshold": 0.642570281124498,
+      "at_0.5": {
+        "threshold": 0.5,
+        "precision": 0.0561941251596424,
+        "recall": 0.8979591836734694,
+        "f1": 0.10576923076923078,
+        "true_positives": 88,
+        "false_positives": 1478,
+        "false_negatives": 10,
+        "true_negatives": 55386
+      },
+      "at_chosen_threshold": {
+        "threshold": 0.99,
+        "precision": 0.5384615384615384,
+        "recall": 0.8571428571428571,
+        "f1": 0.6614173228346457,
+        "true_positives": 84,
+        "false_positives": 72,
+        "false_negatives": 14,
+        "true_negatives": 56792
+      },
+      "ranking": {
+        "pr_auc": 0.7203337493119042,
+        "roc_auc": 0.9722305565445087,
+        "brier": 0.022973562224055295
+      },
+      "ece": 0.06535946219435798
+    },
+    "Random Forest": {
+      "val_pr_auc": 0.7967267111348316,
+      "chosen_threshold": 0.35000000000000003,
+      "val_f1_at_chosen_threshold": 0.823529411764706,
+      "at_0.5": {
+        "threshold": 0.5,
+        "precision": 0.8705882352941177,
+        "recall": 0.7551020408163265,
+        "f1": 0.8087431693989071,
+        "true_positives": 74,
+        "false_positives": 11,
+        "false_negatives": 24,
+        "true_negatives": 56853
+      },
+      "at_chosen_threshold": {
+        "threshold": 0.35000000000000003,
+        "precision": 0.8367346938775511,
+        "recall": 0.8367346938775511,
+        "f1": 0.8367346938775511,
+        "true_positives": 82,
+        "false_positives": 16,
+        "false_negatives": 16,
+        "true_negatives": 56848
+      },
+      "ranking": {
+        "pr_auc": 0.8422868886362389,
+        "roc_auc": 0.9507453516015297,
+        "brier": 0.0005089241495163844
+      },
+      "ece": 0.001398233609179589
+    },
+    "Gradient Boosting": {
+      "val_pr_auc": 0.7169640136191555,
+      "chosen_threshold": 0.92,
+      "val_f1_at_chosen_threshold": 0.7872340425531915,
+      "at_0.5": {
+        "threshold": 0.5,
+        "precision": 0.4648648648648649,
+        "recall": 0.8775510204081632,
+        "f1": 0.607773851590106,
+        "true_positives": 86,
+        "false_positives": 99,
+        "false_negatives": 12,
+        "true_negatives": 56765
+      },
+      "at_chosen_threshold": {
+        "threshold": 0.92,
+        "precision": 0.7766990291262136,
+        "recall": 0.8163265306122449,
+        "f1": 0.7960199004975125,
+        "true_positives": 80,
+        "false_positives": 23,
+        "false_negatives": 18,
+        "true_negatives": 56841
+      },
+      "ranking": {
+        "pr_auc": 0.738311301820497,
+        "roc_auc": 0.9606031002721854,
+        "brier": 0.0018691255189924147
+      },
+      "ece": 0.015893476630326694
+    }
+  },
+  "calibration": {
+    "Logistic Regression": {
+      "raw": {
+        "brier": 0.022973562224055295,
+        "ece": 0.06535946219435798,
+        "at_0.5": {
+          "threshold": 0.5,
+          "precision": 0.0561941251596424,
+          "recall": 0.8979591836734694,
+          "f1": 0.10576923076923078,
+          "true_positives": 88,
+          "false_positives": 1478,
+          "false_negatives": 10,
+          "true_negatives": 55386
+        }
+      },
+      "isotonic": {
+        "brier": 0.0005833594056951477,
+        "ece": 0.0002490419638841633,
+        "at_0.5": {
+          "threshold": 0.5,
+          "precision": 0.8297872340425532,
+          "recall": 0.7959183673469388,
+          "f1": 0.8125,
+          "true_positives": 78,
+          "false_positives": 16,
+          "false_negatives": 20,
+          "true_negatives": 56848
+        }
+      }
+    },
+    "Random Forest": {
+      "raw": {
+        "brier": 0.0005089241495163844,
+        "ece": 0.001398233609179589,
+        "at_0.5": {
+          "threshold": 0.5,
+          "precision": 0.8705882352941177,
+          "recall": 0.7551020408163265,
+          "f1": 0.8087431693989071,
+          "true_positives": 74,
+          "false_positives": 11,
+          "false_negatives": 24,
+          "true_negatives": 56853
+        }
+      },
+      "isotonic": {
+        "brier": 0.0004546499380790868,
+        "ece": 0.00020360387779254753,
+        "at_0.5": {
+          "threshold": 0.5,
+          "precision": 0.845360824742268,
+          "recall": 0.8367346938775511,
+          "f1": 0.8410256410256411,
+          "true_positives": 82,
+          "false_positives": 15,
+          "false_negatives": 16,
+          "true_negatives": 56849
+        }
+      }
+    },
+    "Gradient Boosting": {
+      "raw": {
+        "brier": 0.0018691255189924147,
+        "ece": 0.015893476630326694,
+        "at_0.5": {
+          "threshold": 0.5,
+          "precision": 0.4648648648648649,
+          "recall": 0.8775510204081632,
+          "f1": 0.607773851590106,
+          "true_positives": 86,
+          "false_positives": 99,
+          "false_negatives": 12,
+          "true_negatives": 56765
+        }
+      },
+      "isotonic": {
+        "brier": 0.0005698063131418117,
+        "ece": 0.00031113159649875965,
+        "at_0.5": {
+          "threshold": 0.5,
+          "precision": 0.8210526315789474,
+          "recall": 0.7959183673469388,
+          "f1": 0.8082901554404144,
+          "true_positives": 78,
+          "false_positives": 17,
+          "false_negatives": 20,
+          "true_negatives": 56847
+        }
+      }
+    }
+  },
+  "runtime_seconds": 8.1
+}

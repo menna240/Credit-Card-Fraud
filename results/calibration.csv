@@ -1,0 +1,4 @@
+model,brier_raw,brier_isotonic,ece_raw,ece_isotonic,precision_at_0.5_raw,precision_at_0.5_isotonic,recall_at_0.5_raw,recall_at_0.5_isotonic
+Logistic Regression,0.02297,0.00058,0.06536,0.00025,0.0562,0.8298,0.898,0.7959
+Random Forest,0.00051,0.00045,0.0014,0.0002,0.8706,0.8454,0.7551,0.8367
+Gradient Boosting,0.00187,0.00057,0.01589,0.00031,0.4649,0.8211,0.8776,0.7959

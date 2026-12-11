@@ -1,0 +1,9 @@
+# Tested on Python 3.10.12 with exactly these versions (the ones the results in
+# README.md were produced with).
+pandas==2.3.3
+numpy==2.2.6
+scikit-learn==1.7.2
+matplotlib==3.10.9
+
+# Optional: only needed to open/run notebooks/01_explore.ipynb.
+# jupyter
